@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="AI-Augmented SOC: AD attacks from Kali land in Splunk, SPL detections catch them, and a local LLM triages each alert like a Tier-1 analyst. Wrapped in a rule engine and output validator so the model can never close a case on its own, because it hallucinated, and I documented every failure.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="AI-Augmented SOC: AD attacks from Kali land in Splunk, SPL detections catch them, and a local LLM triages each alert like a Tier-1 analyst. Wrapped in a rule engine and output validator so the model can never close a case on its own, because it hallucinated, and I documented every failure.">
 <style>.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}.t{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}</style>
-<rect x="1" y="1" width="998" height="248" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
-<rect x="1" y="1" width="5" height="248" rx="2" fill="#3fb950"/>
+<rect x="1" y="1" width="998" height="268" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<rect x="1" y="1" width="5" height="268" rx="2" fill="#3fb950"/>
 <text x="28" y="42" class="m" font-size="11.5" letter-spacing="2" fill="#3fb950">FLAGSHIP  //  BLUE TEAM + AI</text>
 <text x="28" y="72" class="t" font-size="24" font-weight="700" fill="#e6edf3">AI-Augmented SOC</text>
 <text x="28" y="102" class="t" font-size="14" fill="#8b949e">AD attacks from Kali land in Splunk, SPL detections catch them, and a local LLM triages each alert like a Tier-1</text>
 <text x="28" y="123" class="t" font-size="14" fill="#8b949e">analyst. Wrapped in a rule engine and output validator so the model can never close a case on its own, because it</text>
 <text x="28" y="144" class="t" font-size="14" fill="#8b949e">hallucinated, and I documented every failure.</text>
-<text x="28" y="172" class="m" font-size="20" font-weight="700" fill="#e6edf3">8</text>
-<text x="28" y="190" class="m" font-size="11" fill="#8b949e">ATT&amp;CK techniques</text>
-<text x="183.6" y="172" class="m" font-size="20" font-weight="700" fill="#e6edf3">8</text>
-<text x="183.6" y="190" class="m" font-size="11" fill="#8b949e">SPL detections</text>
-<text x="318.79999999999995" y="172" class="m" font-size="20" font-weight="700" fill="#e6edf3">0</text>
-<text x="318.79999999999995" y="190" class="m" font-size="11" fill="#8b949e">cases auto-closed by the model</text>
-<rect x="28" y="205" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
-<text x="57.7" y="220" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Splunk</text>
-<rect x="95.4" y="205" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
-<text x="125.1" y="220" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Sysmon</text>
-<rect x="162.8" y="205" width="38.7" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
-<text x="182.2" y="220" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">SPL</text>
-<rect x="209.5" y="205" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
-<text x="239.2" y="220" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Ollama</text>
-<rect x="276.9" y="205" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
-<text x="306.6" y="220" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Python</text>
-<rect x="344.29999999999995" y="205" width="100.8" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
-<text x="394.7" y="220" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">MITRE ATT&amp;CK</text>
+<text x="28" y="192" class="m" font-size="20" font-weight="700" fill="#e6edf3">8</text>
+<text x="28" y="210" class="m" font-size="11" fill="#8b949e">ATT&amp;CK techniques</text>
+<text x="183.6" y="192" class="m" font-size="20" font-weight="700" fill="#e6edf3">8</text>
+<text x="183.6" y="210" class="m" font-size="11" fill="#8b949e">SPL detections</text>
+<text x="318.79999999999995" y="192" class="m" font-size="20" font-weight="700" fill="#e6edf3">0</text>
+<text x="318.79999999999995" y="210" class="m" font-size="11" fill="#8b949e">cases auto-closed by the model</text>
+<rect x="28" y="225" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
+<text x="57.7" y="240" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Splunk</text>
+<rect x="95.4" y="225" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
+<text x="125.1" y="240" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Sysmon</text>
+<rect x="162.8" y="225" width="38.7" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
+<text x="182.2" y="240" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">SPL</text>
+<rect x="209.5" y="225" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
+<text x="239.2" y="240" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Ollama</text>
+<rect x="276.9" y="225" width="59.4" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
+<text x="306.6" y="240" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">Python</text>
+<rect x="344.29999999999995" y="225" width="100.8" height="22" rx="11" fill="#161b22" stroke="#30363d"/>
+<text x="394.7" y="240" text-anchor="middle" class="m" font-size="11" fill="#e6edf3">MITRE ATT&amp;CK</text>
 <text x="976" y="42" text-anchor="end" class="m" font-size="12" fill="#8b949e">ai-augmented-soc ↗</text>
 </svg>
