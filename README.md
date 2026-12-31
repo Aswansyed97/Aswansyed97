@@ -78,8 +78,8 @@ never close a case alone.
 <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=flat-square" alt="Active Directory" />
 
-## Today's koi
+## Night shift
 
-<img src="koi/koi.gif" width="256" alt="My koi" />
-
-<sub>Redrawn every night by a GitHub Action.</sub>
+<p align="center">
+  <img src="assets/dragon.svg" width="100%" alt="An azure Chinese dragon chasing a glowing pearl across a night sky, spinning through whirlwind loops" />
+</p>
