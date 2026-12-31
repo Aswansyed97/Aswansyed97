@@ -81,5 +81,7 @@ never close a case alone.
 ## Night shift
 
 <p align="center">
-  <img src="dragon/dragon.gif" width="480" alt="A pixel-art azure dragon chasing a flaming pearl and coiling into a whirlwind" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/20090528_Beijing_Nine_Dragon_Wall_7984.jpg/1920px-20090528_Beijing_Nine_Dragon_Wall_7984.jpg" width="100%" alt="Golden imperial dragon from the Nine-Dragon Wall in the Forbidden City, Beijing" />
 </p>
+
+<sub>Nine-Dragon Wall, Forbidden City, Beijing. Photo by Jakub Hałun, <a href="https://commons.wikimedia.org/wiki/File:20090528_Beijing_Nine_Dragon_Wall_7984.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</sub>
