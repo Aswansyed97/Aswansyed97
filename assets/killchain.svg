@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Attack chain from brute force to a backdoored Domain Admin, with the Windows event ID that detects each step">
+<style>.m{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}.t{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif}</style>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#f85149"/></marker><marker id="ab" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="#58a6ff"/></marker></defs>
+<rect x="1" y="1" width="998" height="298" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="24" y="38" class="t" font-size="17" font-weight="600" fill="#e6edf3">One domain, eight techniques, eight detections</text>
+<text x="976" y="38" text-anchor="end" class="m" font-size="12" fill="#8b949e">kali  →  DC01  →  splunk  →  local LLM triage</text>
+<text x="24" y="74" class="m" font-size="11.5" letter-spacing="2" fill="#f85149">RED  //  WHAT I RAN</text>
+<text x="24" y="186" class="m" font-size="11.5" letter-spacing="2" fill="#58a6ff">BLUE  //  WHAT CAUGHT IT</text>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.25s" dur=".35s" fill="freeze"/>
+<rect x="24.0" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="79.1" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">Brute force</text>
+<text x="79.1" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1110.001</text>
+<line x1="79.1" y1="152" x2="79.1" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.50s" dur=".35s" fill="freeze"/>
+<rect x="24.0" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="79.1" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="79.1" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4625</text>
+</g>
+<line x1="135.2" y1="116.0" x2="143.2" y2="116.0" stroke="#f85149" stroke-width="1.5" marker-end="url(#ar)" opacity="0"><animate attributeName="opacity" to="1" begin="0.55s" dur=".2s" fill="freeze"/></line>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.70s" dur=".35s" fill="freeze"/>
+<rect x="144.2" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="199.4" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">Password spray</text>
+<text x="199.4" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1110.003</text>
+<line x1="199.4" y1="152" x2="199.4" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="0.95s" dur=".35s" fill="freeze"/>
+<rect x="144.2" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="199.4" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="199.4" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4625</text>
+</g>
+<line x1="255.5" y1="116.0" x2="263.5" y2="116.0" stroke="#f85149" stroke-width="1.5" marker-end="url(#ar)" opacity="0"><animate attributeName="opacity" to="1" begin="1.00s" dur=".2s" fill="freeze"/></line>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="1.15s" dur=".35s" fill="freeze"/>
+<rect x="264.5" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="319.6" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">BloodHound enum</text>
+<text x="319.6" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1087.002</text>
+<line x1="319.6" y1="152" x2="319.6" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="1.40s" dur=".35s" fill="freeze"/>
+<rect x="264.5" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="319.6" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="319.6" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4799 / 4662</text>
+</g>
+<line x1="375.8" y1="116.0" x2="383.8" y2="116.0" stroke="#f85149" stroke-width="1.5" marker-end="url(#ar)" opacity="0"><animate attributeName="opacity" to="1" begin="1.45s" dur=".2s" fill="freeze"/></line>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="1.60s" dur=".35s" fill="freeze"/>
+<rect x="384.8" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="439.9" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">Kerberoasting</text>
+<text x="439.9" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1558.003</text>
+<line x1="439.9" y1="152" x2="439.9" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="1.85s" dur=".35s" fill="freeze"/>
+<rect x="384.8" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="439.9" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="439.9" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4769 RC4</text>
+</g>
+<line x1="496.0" y1="116.0" x2="504.0" y2="116.0" stroke="#f85149" stroke-width="1.5" marker-end="url(#ar)" opacity="0"><animate attributeName="opacity" to="1" begin="1.90s" dur=".2s" fill="freeze"/></line>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="2.05s" dur=".35s" fill="freeze"/>
+<rect x="505.0" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="560.1" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">AS-REP roasting</text>
+<text x="560.1" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1558.004</text>
+<line x1="560.1" y1="152" x2="560.1" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="2.30s" dur=".35s" fill="freeze"/>
+<rect x="505.0" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="560.1" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="560.1" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4768</text>
+</g>
+<line x1="616.2" y1="116.0" x2="624.2" y2="116.0" stroke="#f85149" stroke-width="1.5" marker-end="url(#ar)" opacity="0"><animate attributeName="opacity" to="1" begin="2.35s" dur=".2s" fill="freeze"/></line>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="2.50s" dur=".35s" fill="freeze"/>
+<rect x="625.2" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="680.4" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">Pass-the-Hash</text>
+<text x="680.4" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1550.002</text>
+<line x1="680.4" y1="152" x2="680.4" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="2.75s" dur=".35s" fill="freeze"/>
+<rect x="625.2" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="680.4" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="680.4" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4624 NTLM</text>
+</g>
+<line x1="736.5" y1="116.0" x2="744.5" y2="116.0" stroke="#f85149" stroke-width="1.5" marker-end="url(#ar)" opacity="0"><animate attributeName="opacity" to="1" begin="2.80s" dur=".2s" fill="freeze"/></line>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="2.95s" dur=".35s" fill="freeze"/>
+<rect x="745.5" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="800.6" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">DCSync</text>
+<text x="800.6" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1003.006</text>
+<line x1="800.6" y1="152" x2="800.6" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="3.20s" dur=".35s" fill="freeze"/>
+<rect x="745.5" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="800.6" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="800.6" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4662</text>
+</g>
+<line x1="856.8" y1="116.0" x2="864.8" y2="116.0" stroke="#f85149" stroke-width="1.5" marker-end="url(#ar)" opacity="0"><animate attributeName="opacity" to="1" begin="3.25s" dur=".2s" fill="freeze"/></line>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="3.40s" dur=".35s" fill="freeze"/>
+<rect x="865.8" y="84" width="110.2" height="64" rx="8" fill="#161b22" stroke="#f85149" stroke-opacity=".75"/>
+<text x="920.9" y="111" text-anchor="middle" class="t" font-size="12" font-weight="600" fill="#e6edf3">Backdoor DA</text>
+<text x="920.9" y="131" text-anchor="middle" class="m" font-size="11" fill="#8b949e">T1098</text>
+<line x1="920.9" y1="152" x2="920.9" y2="170" stroke="#30363d" stroke-dasharray="3 4"/>
+</g>
+<g opacity="0"><animate attributeName="opacity" to="1" begin="3.65s" dur=".35s" fill="freeze"/>
+<rect x="865.8" y="196" width="110.2" height="64" rx="8" fill="#161b22" stroke="#58a6ff" stroke-opacity=".75"/>
+<text x="920.9" y="221" text-anchor="middle" class="m" font-size="10.5" fill="#8b949e">EventCode</text>
+<text x="920.9" y="242" text-anchor="middle" class="m" font-size="13.5" font-weight="700" fill="#58a6ff">4728</text>
+</g>
+<rect x="24" y="80" width="3" height="184" fill="#3fb950" opacity=".0"><animate attributeName="x" values="24;973" dur="6.0s" begin="4.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.55;.55;0" keyTimes="0;.05;.9;1" dur="6.0s" begin="4.2s" repeatCount="indefinite"/></rect>
+<text x="24" y="282" class="m" font-size="11.5" fill="#8b949e">every step run against VMs I own  ·  every detection written in SPL  ·  every alert triaged, and second-guessed</text>
+</svg>
