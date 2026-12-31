@@ -81,5 +81,5 @@ never close a case alone.
 ## Night shift
 
 <p align="center">
-  <img src="assets/dragon.svg" width="100%" alt="An azure Chinese dragon chasing a glowing pearl across a night sky, spinning through whirlwind loops" />
+  <img src="dragon/dragon.gif" width="480" alt="A pixel-art azure dragon chasing a flaming pearl and coiling into a whirlwind" />
 </p>
